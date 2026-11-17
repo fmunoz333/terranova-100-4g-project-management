@@ -1,6 +1,11 @@
-> **Portfolio Showcase — hypothetical project, real methodology**
-> Terranova 100 4G is a professional showcase derived directly from my practical experience managing a large-scale 4G mobile network build for a national telecommunications operator in Ecuador. To protect confidentiality and comply fully with NDA obligations, the programme has been re-scoped and re-situated in rural Northern Spain. The figures, geography, and company name are fictional — the PMO methodology, governance model, WBS structure, and reporting framework are the real, production-tested discipline I use to run large infrastructure programmes.
+> **Portfolio classification:** Hypothetical case study / portfolio demonstration  
+> **Purpose:** Demonstrate PMBOK-aligned planning, governance, WBS, schedule, risk and stakeholder management for a 100-site 4G rollout..  
+> **Data / confidentiality:** Project name, geography, figures and company are fictional; methodology and governance practices are based on professional experience.  
+> **Author:** Fernando Muñoz Rivadeneira · Quito, Ecuador  
+> **Related profile:** [Professional CV](https://fmunoz333.github.io/fernando-munoz-cv/) · [GitHub profile](https://github.com/fmunoz333)  
+> **Contact:** [fxmr.consult@gmail.com](mailto:fxmr.consult@gmail.com) · [LinkedIn](https://www.linkedin.com/in/fernando-munoz-4737571)
 
+---
 # 📡 Terranova 100 4G — Project Management
 
 [![PMBOK](https://img.shields.io/badge/PMBOK-8th%20Edition-blue.svg)](#-methodology-alignment)
@@ -277,19 +282,6 @@ Closing that gap is, in the end, the programme's real deliverable.
 - **Reporting has to be layered by audience, not centralized in one dashboard.** A Sponsor deciding whether to release the next funding tranche and a crew lead deciding which task to pick up next need fundamentally different views of the same underlying schedule.
 - **Task-level Earned Value turns a schedule into a control instrument.** Rolling BCWS/BCWP/ACWP up through six WBS levels lets the programme office say precisely which crew, province, or single site is driving any cost or schedule deviation — not just whether the programme overall is on track.
 
----
-
-## 👤 About the Author & Contact
-
-**Fernando Muñoz** — Senior Data Analyst / Project & Program Management Consultant
-
-*30+ Years Leading Technology & Infrastructure Programs ($84M+ Portfolios)*
-
-- **PMP® Certified** | **Scrum Master (PSM I)** | **Six Sigma Black Belt**
-- 🌐 **Interactive Portfolio:** [fmunoz333.github.io/fernando-munoz-cv](https://fmunoz333.github.io/fernando-munoz-cv/)
-- 💼 **Services & Consulting:** [fmunoz333.github.io/professional-services](https://fmunoz333.github.io/professional-services/)
-- 📧 **Email:** [fxmr.consult@gmail.com](mailto:fxmr.consult@gmail.com)
-- 🔗 **LinkedIn:** [linkedin.com/in/fernando-munoz-4737571](https://www.linkedin.com/in/fernando-munoz-4737571)
 
 ---
 
@@ -305,4 +297,19 @@ Closing that gap is, in the end, the programme's real deliverable.
 
 Made by Fernando Muñoz
 
+[⬆ Back to Top](#-terranova-4g-100--project-management)
+
 </div>
+
+---
+
+## Author & Professional Context
+
+**Fernando Muñoz Rivadeneira** — Data Analyst, Project & Program Manager, and Technology & Operations Leader with 30+ years of experience across telecommunications, IT infrastructure, PMO governance, operational improvement, risk management, and business intelligence.
+
+This repository is part of my professional portfolio. The classification and data provenance stated at the top of this README define how its results should be interpreted.
+
+- **Professional CV:** https://fmunoz333.github.io/fernando-munoz-cv/
+- **Professional services:** https://fmunoz333.github.io/professional-services/
+- **LinkedIn:** https://www.linkedin.com/in/fernando-munoz-4737571
+- **Email:** fxmr.consult@gmail.com
